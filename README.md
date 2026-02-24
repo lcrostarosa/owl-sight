@@ -48,3 +48,11 @@ Otherwise, ensure you have Bun installed and run:
 bun install
 cd packages/tui && bun run dev
 ```
+
+## Screenshots
+
+### Dashboard Overview
+
+The main dashboard showing the AWS provider view with navigation tabs (Overview, Services, Trend, Audit, Settings) and provider switcher for AWS and Cloudflare.
+
+<img src="./docs/screenshots/dashboard-overview.png" alt="owl-sight dashboard overview" width="100%"/>
